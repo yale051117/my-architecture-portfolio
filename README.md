@@ -36,4 +36,7 @@ sw/
 - localStorage를 활용한 좋아요 상태 영구 저장
 - 깔끔하고 현대적인 UI 디자인
 
+## 라이브 데모 링크
+https://yale051117.github.io/my-architecture-portfolio/
+
 
